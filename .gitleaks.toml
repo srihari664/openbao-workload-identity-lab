@@ -1,0 +1,8 @@
+﻿# Files and demos that use local dummy values are not production configurations.
+# Never add OpenBao initialization output, tokens, unseal keys, database passwords,
+# Kubernetes credentials, or dynamic database credentials to this repository.
+
+version: 1
+
+# This file is documentation for a human-operated trusted checkout. It does not replace
+# remote secret scanning or push protection, which should be enabled in GitHub settings.

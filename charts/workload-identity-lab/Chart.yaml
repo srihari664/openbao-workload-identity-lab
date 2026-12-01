@@ -1,0 +1,6 @@
+﻿apiVersion: v2
+name: workload-identity-lab
+description: Synthetic PostgreSQL workload for an OpenBao Kubernetes identity lab
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

@@ -1,0 +1,21 @@
+﻿replicaCount: 1
+
+postgres:
+  image: postgres:17-alpine
+  database: labdb
+  username: lab_app
+  existingSecret: postgres-bootstrap
+  passwordKey: password
+
+app:
+  serviceAccountName: catalog-app
+  image: workload-identity-lab:dev
+  imagePullPolicy: Never
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 250m
+    memory: 128Mi

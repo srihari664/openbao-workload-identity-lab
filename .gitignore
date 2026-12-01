@@ -1,0 +1,16 @@
+﻿.git/
+.terraform/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.kubeconfig
+*.tfstate
+*.tfstate.*
+*.pem
+*.key
+*.crt
+*.token
+*.secret
