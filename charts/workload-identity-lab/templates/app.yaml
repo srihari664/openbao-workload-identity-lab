@@ -1,4 +1,4 @@
-﻿apiVersion: apps/v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: {{ .Release.Name }}-app
@@ -30,11 +30,13 @@ spec:
           imagePullPolicy: {{ .Values.app.imagePullPolicy }}
           env:
             - name: BAO_ADDR
-              value: "https://openbao.openbao.svc:8200"
+              value: {{ .Values.app.baoAddress | quote }}
             - name: BAO_CACERT
               value: "/var/run/openbao-ca/ca.crt"
             - name: BAO_ROLE
-              value: "catalog-app"
+              value: {{ .Values.app.baoRole | quote }}
+            - name: BAO_DATABASE_SECRET_PATH
+              value: {{ .Values.app.databaseSecretPath | quote }}
             - name: PGHOST
               value: "{{ .Release.Name }}-postgres"
             - name: PGDATABASE

@@ -1,4 +1,4 @@
-﻿.git/
+.git/
 .terraform/
 .venv/
 __pycache__/
@@ -14,3 +14,5 @@ __pycache__/
 *.crt
 *.token
 *.secret
+# Replace the Python placeholder with Java 21/Spring Boot.
+target/
